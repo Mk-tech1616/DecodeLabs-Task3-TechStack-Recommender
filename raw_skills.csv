@@ -1,0 +1,11 @@
+role,category,skills,description
+AI Engineer,Artificial Intelligence,"python machine learning deep learning neural networks tensorflow pytorch nlp computer vision pandas numpy scikit learn","Builds AI models and intelligent systems using machine learning and deep learning."
+Data Scientist,Data Science,"python sql pandas numpy statistics data visualization machine learning power bi tableau excel matplotlib seaborn","Analyzes data, builds models, and creates insights for business decisions."
+Backend Developer,Web Development,"python flask django fastapi sql mysql postgresql api rest git docker authentication database","Builds server-side applications, APIs, and database-driven systems."
+Frontend Developer,Web Development,"html css javascript react bootstrap tailwind responsive design ui ux web design git","Creates user interfaces and responsive websites using frontend technologies."
+DevOps Engineer,Cloud and DevOps,"linux docker kubernetes aws cloud ci cd git github actions monitoring automation shell scripting","Manages deployment, cloud infrastructure, automation, and DevOps pipelines."
+Cloud Engineer,Cloud Computing,"aws azure google cloud linux docker kubernetes networking security cloud computing terraform","Builds and manages cloud-based systems and infrastructure."
+Data Analyst,Data Analytics,"excel sql power bi tableau python pandas data cleaning statistics dashboard reporting visualization","Works with data reports, dashboards, and business analytics."
+ML Engineer,Machine Learning,"python machine learning scikit learn tensorflow pytorch model deployment feature engineering mlops docker flask","Builds and deploys machine learning models in real-world applications."
+Cybersecurity Analyst,Security,"network security linux ethical hacking cyber security firewalls risk analysis python penetration testing","Protects systems from cyber attacks and security threats."
+Full Stack Developer,Web Development,"html css javascript python flask django react sql database api git responsive design","Develops both frontend and backend parts of web applications."

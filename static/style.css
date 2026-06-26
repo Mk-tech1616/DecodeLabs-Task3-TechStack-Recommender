@@ -1,0 +1,259 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef8ff;
+    color: #1f2937;
+}
+
+header {
+    background: #0b1628;
+    color: white;
+    padding: 22px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header p {
+    color: #cbd5e1;
+    margin-top: 5px;
+}
+
+#theme-toggle {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 12px;
+    background: #7c3aed;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 24px;
+    padding: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card h2 {
+    color: #6d28d9;
+    margin-bottom: 15px;
+}
+
+.input-card {
+    grid-row: span 2;
+}
+
+.input-card p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.skill input {
+    display: none;
+}
+
+.skill span {
+    display: block;
+    padding: 12px;
+    border-radius: 12px;
+    background: #f1f5f9;
+    cursor: pointer;
+    text-align: center;
+    font-weight: bold;
+    border: 2px solid transparent;
+}
+
+.skill input:checked + span {
+    background: linear-gradient(135deg, #7c3aed, #ec4899);
+    color: white;
+}
+
+#recommend-btn {
+    width: 100%;
+    margin-top: 22px;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #7c3aed, #ec4899);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#error {
+    margin-top: 15px;
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.result-card {
+    min-height: 400px;
+}
+
+.empty {
+    color: #777;
+    font-size: 18px;
+}
+
+.recommendation {
+    background: #f8fafc;
+    margin-bottom: 18px;
+    padding: 18px;
+    border-radius: 15px;
+    border-left: 6px solid #7c3aed;
+}
+
+.recommendation h3 {
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.category {
+    color: #6d28d9;
+    font-weight: bold;
+}
+
+.description {
+    margin: 10px 0;
+    color: #4b5563;
+}
+
+.score-bar {
+    height: 16px;
+    background: #e5e7eb;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.score-fill {
+    height: 100%;
+    background: linear-gradient(135deg, #7c3aed, #ec4899);
+    width: 0;
+    transition: width 0.7s ease;
+}
+
+.score-text {
+    font-weight: bold;
+    color: #16a34a;
+}
+
+.skill-tags {
+    margin-top: 12px;
+}
+
+.skill-tags span {
+    display: inline-block;
+    background: #ede9fe;
+    color: #5b21b6;
+    padding: 6px 10px;
+    border-radius: 20px;
+    margin: 4px;
+    font-size: 13px;
+}
+
+.about-card,
+.workflow-card {
+    grid-column: span 1;
+}
+
+.about-card p {
+    line-height: 1.7;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.steps div {
+    background: #f1f5f9;
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: bold;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0b1628;
+    color: white;
+}
+
+/* Dark Mode */
+body.dark {
+    background: #111827;
+    color: white;
+}
+
+body.dark .card {
+    background: #1f2937;
+    color: white;
+}
+
+body.dark .skill span,
+body.dark .recommendation,
+body.dark .steps div {
+    background: #111827;
+    color: white;
+}
+
+body.dark .description,
+body.dark .input-card p,
+body.dark .empty {
+    color: #d1d5db;
+}
+
+body.dark .recommendation h3 {
+    color: white;
+}
+
+/* Mobile Responsive */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .input-card {
+        grid-row: auto;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+}

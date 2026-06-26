@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Tech Stack Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <div>
+        <h1>🧠 AI Tech Stack Recommender</h1>
+        <p>Project 3 - AI Recommendation Logic</p>
+    </div>
+    <button id="theme-toggle">🌙 Dark Mode</button>
+</header>
+
+<main class="container">
+
+    <section class="card input-card">
+        <h2>🎯 Select Your Skills</h2>
+        <p>Select at least 3 skills to get career recommendations.</p>
+
+        <div class="skills-grid">
+            {% for skill in skills %}
+            <label class="skill">
+                <input type="checkbox" value="{{ skill }}">
+                <span>{{ skill }}</span>
+            </label>
+            {% endfor %}
+        </div>
+
+        <button id="recommend-btn">🚀 Get Recommendations</button>
+        <p id="error"></p>
+    </section>
+
+    <section class="card result-card">
+        <h2>🏆 Top Career Recommendations</h2>
+        <div id="results">
+            <p class="empty">Your recommendations will appear here.</p>
+        </div>
+    </section>
+
+    <section class="card about-card">
+         <h2>📚 About Recommendation Systems</h2>
+        <p>
+            This project uses TF-IDF Vectorization and Cosine Similarity
+            to match user skills with career roles and recommend the most suitable paths.
+        </p>
+    </section>
+
+    <section class="card workflow-card">
+        <h2>⚙️ How It Works</h2>
+        <div class="steps">
+            <div>1️⃣ User selects skills</div>
+            <div>2️⃣ Skills converted to vectors</div>
+            <div>3️⃣ Cosine similarity calculated</div>
+            <div>4️⃣ Top roles recommended</div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    Made with ❤️ using Flask, Python, Scikit-learn, HTML, CSS & JavaScript
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
